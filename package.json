@@ -19,7 +19,7 @@
     "@astrojs/partytown": "2.1.4",
     "@astrojs/sitemap": "3.5.1",
     "@tailwindcss/vite": "4.1.13",
-    "astro": "5.13.5",
+    "astro": "5.15.6",
     "gsap": "3.13.0",
     "tailwindcss": "4.1.13"
   },
